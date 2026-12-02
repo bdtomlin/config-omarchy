@@ -62,6 +62,7 @@ o.window([[ai\.storyteller\..*]], { scroll_touchpad = 1.5 })
 
 hl.config({
 	input = {
+		sensitivity = 0.25,
 		-- 0	Click to focus, 1	Hover focuses the window (Omarchy default),
 		-- 2	Hover moves pointer focus only; a click moves keyboard focus, 3	Hover never moves keyboard focus, and a click does not either
 		follow_mouse = 2,

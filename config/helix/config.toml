@@ -1,0 +1,5 @@
+theme = "dim-guides"
+
+[editor.indent-guides]
+render = true
+"ui.virtual.indent-guide" = { modifiers = ["dim"] }

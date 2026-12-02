@@ -2,6 +2,11 @@
 
 ## Add keyd and my mappings:
 
+omarchy pkg install keyd
+Create /etc/keyd/default.conf
+add contents from ./keyd.conf
+
+references:
 https://github.com/omacom/omarchy/discussions/175
 https://github.com/bdtomlin/config-arch/blob/main/keyd.conf
 
