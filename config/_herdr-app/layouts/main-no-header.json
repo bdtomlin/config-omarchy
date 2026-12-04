@@ -262,6 +262,16 @@
             "type": "column",
             "children": [
                 {
+                    "id": "sidebar-toggle",
+                    "type": "block",
+                    "size": {
+                        "px": 0
+                    },
+                    "content": {
+                        "mod": "sidebar-toggle"
+                    }
+                },
+                {
                     "id": "tabs",
                     "type": "block",
                     "content": {

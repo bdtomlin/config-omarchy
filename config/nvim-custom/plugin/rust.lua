@@ -21,9 +21,15 @@ local function attach_close(buf)
 	vim.keymap.set("n", "q", function()
 		close_output(buf)
 	end, { buffer = buf, nowait = true, silent = true, desc = "Close cargo output" })
+	vim.keymap.set("n", "<cr>", function()
+		close_output(buf)
+	end, { buffer = buf, nowait = true, silent = true, desc = "Close cargo output" })
 end
 
 local function cargo(args)
+	if vim.bo.modified and vim.bo.buftype == "" and vim.api.nvim_buf_get_name(0) ~= "" then
+		vim.cmd.update()
+	end
 	local fired = false
 	local id = vim.api.nvim_create_autocmd("TermOpen", {
 		once = true,
