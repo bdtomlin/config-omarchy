@@ -1,0 +1,26 @@
+{
+  "zoom": 1,
+  "sounds": {
+    "enabled": true
+  },
+  "font": "JetBrainsMono Nerd Font",
+  "font_size": 14,
+  "font_ligatures": false,
+  "terminal_line_height": 1,
+  "terminal_cell_width": 1,
+  "terminal_scroll_speed": 1,
+  "ui_font": "Inter",
+  "telemetry": false,
+  "minimum_contrast": 1,
+  "theme": "omarchy",
+  "layouts": {
+    "main": {
+      "space_marks": "letter",
+      "sidebar_button": "rail"
+    },
+    "main-no-header": {
+      "space_marks": "letter",
+      "sidebar_button": "rail"
+    }
+  }
+}
