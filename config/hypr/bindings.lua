@@ -111,7 +111,7 @@ o.bind("SUPER + SHIFT + R", "Narrower column", hl.dsp.layout("colresize -conf"))
 o.rebind("SUPER + SHIFT + F", "Half column", hl.dsp.layout("colresize 0.49"))
 
 o.bind("SUPER + E", "Yazi", { tui = "yazi", focus = true })
-o.rebind("SUPER + SHIFT + E", "File manager", { launch = "folio --new-window", focus = "folio" })
+o.rebind("SUPER + SHIFT + E", "File manager", { launch = "folio", focus = "folio" })
 o.rebind("SUPER + N", "Notes", { launch = "obsidian", focus = "obsidian" })
 o.rebind("SUPER + Return", "Herdr App", { launch = "herdr-app", focus = true })
 o.rebind("SUPER + SHIFT + RETURN", "Terminal", o.launch_terminal())
