@@ -26,7 +26,7 @@ local function attach_close(buf)
 	end, { buffer = buf, nowait = true, silent = true, desc = "Close cargo output" })
 end
 
-local function cargo(args)
+local function cargo(cmd)
 	if vim.bo.modified and vim.bo.buftype == "" and vim.api.nvim_buf_get_name(0) ~= "" then
 		vim.cmd.update()
 	end
@@ -38,7 +38,7 @@ local function cargo(args)
 			attach_close(ev.buf)
 		end,
 	})
-	vim.cmd("Cargo " .. args)
+	vim.cmd(cmd)
 	if not fired then
 		pcall(vim.api.nvim_del_autocmd, id)
 	end
@@ -47,8 +47,8 @@ local function cargo(args)
 end
 
 vim.keymap.set("n", "<leader>rr", function()
-	cargo("run")
+	cargo("Cruntarget")
 end, { desc = "Cargo Run Rust code" })
 vim.keymap.set("n", "<leader>rt", function()
-	cargo("test")
+	cargo("Ctest")
 end, { desc = "Cargo Run Rust tests" })
