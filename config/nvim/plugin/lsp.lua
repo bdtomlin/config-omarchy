@@ -74,6 +74,17 @@ vim.lsp.config("vtsls", {
 	end,
 })
 
+-- Mason's ruby-lsp binstub is tied to whichever Ruby installed the gem.
+-- This project pins Ruby in .ruby-version, and Bundler refuses to boot
+-- ruby-lsp on any other interpreter. rbenv selects that Ruby from the
+-- project root before the server starts.
+vim.lsp.config("ruby_lsp", {
+	cmd = function(dispatchers, config)
+		local root = (config and (config.cmd_cwd or config.root_dir)) or vim.uv.cwd()
+		return vim.lsp.rpc.start({ "rbenv", "exec", "ruby-lsp" }, dispatchers, { cwd = root })
+	end,
+})
+
 -- ========================
 -- Formatting with conform.nvim
 -- ========================
@@ -165,7 +176,7 @@ vim.lsp.config("*", { capabilities = capabilities })
 
 vim.lsp.enable({
 	"lua_ls",
-	"ruby-lsp",
+	"ruby_lsp",
 })
 
 vim.keymap.set("n", "gd", vim.lsp.buf.definition)
