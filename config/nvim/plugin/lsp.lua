@@ -127,17 +127,18 @@ vim.diagnostic.config({
 	severity_sort = true,
 	update_in_insert = false,
 	float = { border = "rounded", source = "if_many" },
-	virtual_text = {
-		spacing = 2,
-		source = "if_many",
-		prefix = "●",
-		format = function(diagnostic)
-			if diagnostic.code == "inactive_code" or diagnostic.code == "inactive-code" then
-				return nil
-			end
-			return diagnostic.message
-		end,
-	},
+	virtual_text = false,
+	-- virtual_text = {
+	-- 	spacing = 2,
+	-- 	source = "if_many",
+	-- 	prefix = "●",
+	-- 	format = function(diagnostic)
+	-- 		if diagnostic.code == "inactive_code" or diagnostic.code == "inactive-code" then
+	-- 			return nil
+	-- 		end
+	-- 		return diagnostic.message
+	-- 	end,
+	-- },
 })
 
 require("btomlin.inactive_dim").setup()

@@ -94,10 +94,12 @@ o.rebind("SUPER + SHIFT + L", "Swap column right", hl.dsp.window.swap({ directio
 o.rebind("SUPER + SHIFT + K", "Swap column left", hl.dsp.window.swap({ direction = "u" }))
 o.rebind("SUPER + SHIFT + J", "Swap column right", hl.dsp.window.swap({ direction = "d" }))
 
-o.bind("SUPER + ALT + H", "Move window to left monitor", o.workspaces.move_window_to_monitor("l"))
-o.rebind("SUPER + ALT + L", "Move window to right monitor", o.workspaces.move_window_to_monitor("r"))
-o.bind("SUPER + SHIFT + ALT + H", "Move workspace to left monitor", o.workspaces.move_to_monitor("l"))
-o.rebind("SUPER + SHIFT + ALT + L", "Move workspace to right monitor", o.workspaces.move_to_monitor("r"))
+o.rebind("SUPER + ALT + L", "Focus on next monitor", hl.dsp.focus({ monitor = "+1" }))
+o.rebind("Super + ALT + H", "Focus on previous monitor", hl.dsp.focus({ monitor = "-1" }))
+o.bind("SUPER + SHIFT + ALT + H", "Move workspace to left monitor", o.workspaces.move_window_to_monitor("l"))
+o.rebind("SUPER + SHIFT + ALT + L", "Move workspace to right monitor", o.workspaces.move_window_to_monitor("r"))
+o.rebind("SUPER + SHIFT + ALT + CTRL + H", "Move window to left monitor", o.workspaces.move_to_monitor("l"))
+o.rebind("SUPER + SHIFT + ALT + CTRL + L", "Move window to right monitor", o.workspaces.move_to_monitor("r"))
 -- o.rebind("SUPER + RIGHT", "Move window to right monitor", hl.dsp.window.move({monitor = "l"}))
 -- o.rebind("SUPER + LEFT", "Move window to left monitor", hl.dsp.window.move({monitor = "r"}))
 

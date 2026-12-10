@@ -74,7 +74,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#cfb28a</string>
+				<string>#85c48e</string>
 			</dict>
 		</dict>
 		<dict>
@@ -85,7 +85,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#cfb28a</string>
+				<string>#85c48e</string>
 			</dict>
 		</dict>
 		<dict>
@@ -700,7 +700,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#cfb28a</string>
+				<string>#85c48e</string>
 			</dict>
 		</dict>
 		<dict>
@@ -761,7 +761,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#cfb28a</string>
+				<string>#85c48e</string>
 			</dict>
 		</dict>
 		<dict>
@@ -796,7 +796,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#cfb28a</string>
+				<string>#85c48e</string>
 			</dict>
 		</dict>
 		<dict>
@@ -902,6 +902,6 @@
 		</dict>
 	</array>
 	<key>uuid</key>
-	<string>9b1a0bf4-cbd8-4759-80f0-910abb919523</string>
+	<string>0aebbc49-aa28-4ec4-8969-b9bc0d5a1e8d</string>
 </dict>
 </plist>

@@ -1,0 +1,147 @@
+{
+    "bar": {
+        "background": "none",
+        "layout": {
+            "center": [
+                {
+                    "format": "h:mm AP",
+                    "formatAlt": "d MMMM 'W'ww yyyy",
+                    "id": "omarchy.clock",
+                    "verticalFormat": "HH\n—\nmm"
+                }
+            ],
+            "centerBegin": [
+                {
+                    "id": "omarchy.indicators"
+                }
+            ],
+            "centerEnd": [
+                {
+                    "cities": [
+                        {
+                            "name": "Central",
+                            "zone": "US/Central"
+                        },
+                        {
+                            "name": "Sao Paulo",
+                            "zone": "America/Sao_Paulo"
+                        },
+                        {
+                            "name": "London",
+                            "zone": "Europe/London"
+                        },
+                        {
+                            "name": "Dubai",
+                            "zone": "Asia/Dubai"
+                        },
+                        {
+                            "name": "Tokyo",
+                            "zone": "Asia/Tokyo"
+                        }
+                    ],
+                    "id": "omarchy.elsewhen"
+                },
+                {
+                    "id": "omarchy.weather"
+                },
+                {
+                    "id": "omarchy.system-update"
+                }
+            ],
+            "left": [
+                {
+                    "id": "omarchy.menu"
+                },
+                {
+                    "id": "omarchy.workspaces"
+                },
+                {
+                    "id": "io.github.jvaxx.scrolling-position",
+                    "mode": "pips"
+                },
+                {
+                    "id": "omarchy.active-window"
+                }
+            ],
+            "right": [
+                {
+                    "id": "omarchy.tray"
+                },
+                {
+                    "id": "blackcode.omatableplus"
+                },
+                {
+                    "id": "blackcode.omadbngin"
+                },
+                {
+                    "id": "corico.monitor"
+                },
+                {
+                    "id": "io.github.ajanraj.chroma"
+                },
+                {
+                    "id": "omarchy.lock"
+                },
+                {
+                    "id": "omarchy.keyboard-layout"
+                },
+                {
+                    "id": "omarchy.agents",
+                    "providers": {
+                        "cursor": {
+                            "enabled": false
+                        },
+                        "grok": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "id": "omarchy.bluetooth"
+                },
+                {
+                    "id": "omarchy.network"
+                },
+                {
+                    "id": "omarchy.mv7plus"
+                },
+                {
+                    "id": "omarchy.audio"
+                },
+                {
+                    "id": "omarchy.power"
+                }
+            ],
+            "tray": [
+                {
+                    "id": "superwhisper.panel"
+                }
+            ]
+        },
+        "position": "top"
+    },
+    "dock": {
+        "background": "none",
+        "pinned": [
+            "folio",
+            "chromium",
+            "foot",
+            "omacalc",
+            "omawrite",
+            "X",
+            "YouTube"
+        ],
+        "position": "bottom",
+        "visibility": "off"
+    },
+    "idle": {
+        "lock": 450,
+        "screensaver": 300
+    },
+    "plugins": [
+        {
+            "id": "io.github.0x1ocean.omatrix"
+        }
+    ],
+    "version": 1
+}

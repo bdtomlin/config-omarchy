@@ -42,8 +42,9 @@ vim.opt.splitright = true
 
 vim.opt.updatetime = 50
 -- vim.opt.colorcolumn = "80"
-vim.opt.cursorcolumn = true
+vim.opt.cursorcolumn = false
 vim.opt.cursorline = true
+vim.opt.cursorlineopt = "number"
 
 vim.g.mapleader = " "
 
@@ -59,6 +60,6 @@ vim.g.loaded_netrw = 1
 vim.opt.mousescroll = "ver:1,hor:1"
 
 if vim.g.neovide then
-  vim.o.guifont = "JetBrainsMono Nerd Font:h11"
-  vim.g.neovide_cursor_animation_length = 0
+	vim.o.guifont = "JetBrainsMono Nerd Font:h11"
+	vim.g.neovide_cursor_animation_length = 0
 end
