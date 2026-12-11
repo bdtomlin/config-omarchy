@@ -196,3 +196,41 @@ vim.keymap.set("n", "<C-k>", vim.lsp.buf.signature_help)
 vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename)
 vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action)
 vim.keymap.set("n", "<C-x>", vim.diagnostic.open_float)
+
+-- rust inline types
+vim.api.nvim_create_autocmd("LspAttach", {
+	callback = function(args)
+		local client = vim.lsp.get_client_by_id(args.data.client_id)
+		if client and client.name == "rust_analyzer" then
+			vim.lsp.inlay_hint.enable(true, { bufnr = args.buf })
+		end
+	end,
+})
+
+vim.api.nvim_create_autocmd("ColorScheme", {
+	callback = function()
+		vim.api.nvim_set_hl(0, "LspInlayHint", { link = "NonText" })
+	end,
+})
+
+vim.keymap.set("n", "<leader>ih", function()
+	local bufnr = vim.api.nvim_get_current_buf()
+	vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled({ bufnr = bufnr }), { bufnr = bufnr })
+end, { desc = "Toggle inlay type hints" })
+
+vim.lsp.config("rust_analyzer", {
+	settings = {
+		["rust-analyzer"] = {
+			inlayHints = {
+				typeHints = { enable = true },
+				parameterHints = { enable = true },
+				chainingHints = { enable = true },
+				closingBraceHints = { enable = true },
+				closureReturnTypeHints = { enable = "always" },
+				lifetimeElisionHints = { enable = "skip_trivial", useParameterNames = true },
+				maxLength = 25,
+				renderColons = true,
+			},
+		},
+	},
+})
