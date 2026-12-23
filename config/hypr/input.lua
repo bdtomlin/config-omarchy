@@ -57,9 +57,6 @@ o.window([[ai\.storyteller\..*]], { scroll_touchpad = 1.5 })
 -- hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
 
 -- Enable touchpad gestures for moving focus (helpful on scrolling layout).
--- hl.gesture({ fingers = 3, direction = "left", action = function() hl.dispatch(hl.dsp.focus({ direction = "l" })) end })
--- hl.gesture({ fingers = 3, direction = "right", action = function() hl.dispatch(hl.dsp.focus({ direction = "r" })) end })
-
 hl.config({
 	input = {
 		sensitivity = 0.25,
@@ -74,22 +71,28 @@ hl.config({
 			tap_to_click = false,
 		},
 	},
+	gestures = {
+		scrolling = {
+			move_snap_to_grid = false, -- snap to the column grid on release
+			move_snap_cursor = true, -- warp the cursor onto the newly focused window
+		},
+	},
 })
--- hl.gesture({ fingers = 3, direction = "horizontal", action = "scroll_move", scale = 1.5 })
+hl.gesture({ fingers = 3, direction = "horizontal", action = "scroll_move", scale = 1.5 })
 -- hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
 
 -- Enable touchpad gestures for moving focus (helpful on scrolling layout).
-hl.gesture({
-	fingers = 3,
-	direction = "right",
-	action = function()
-		hl.dispatch(hl.dsp.focus({ direction = "l" }))
-	end,
-})
-hl.gesture({
-	fingers = 3,
-	direction = "left",
-	action = function()
-		hl.dispatch(hl.dsp.focus({ direction = "r" }))
-	end,
-})
+-- hl.gesture({
+-- 	fingers = 3,
+-- 	direction = "right",
+-- 	action = function()
+-- 		hl.dispatch(hl.dsp.focus({ direction = "l" }))
+-- 	end,
+-- })
+-- hl.gesture({
+-- 	fingers = 3,
+-- 	direction = "left",
+-- 	action = function()
+-- 		hl.dispatch(hl.dsp.focus({ direction = "r" }))
+-- 	end,
+-- })
