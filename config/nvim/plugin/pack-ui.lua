@@ -10,7 +10,7 @@ require("pack_ui").setup({
 	auto_check = false, -- on setup, check remotes and notify if updates exist
 	auto_update = false, -- on setup, apply every available update automatically
 	keymaps = {
-		prefix = "<leader>p",
+		prefix = "<leader>q",
 		status = "s", -- <leader>ps -> :PackStatus
 		update_all = "U", -- <leader>pU -> :PackUpdateAll
 	},
